@@ -9,8 +9,8 @@ dns:
   ipv6: false
   enhanced-mode: redir-host
   nameserver:
-  - https://8.8.8.8/dns-query#自动切换
-  - https://1.1.1.1/dns-query#自动切换
+  - https://8.8.8.8/dns-query#自动优选
+  - https://1.1.1.1/dns-query#自动优选
   proxy-server-nameserver:
   - 223.5.5.5
   - 8.8.8.8
@@ -451,26 +451,57 @@ proxies:
     path: /
     headers:
       Host: 1-5l3.pages.dev
-- name: '[freeSub] D🔴🇭🇰hos[🧩🎵🎮✈️]_dokng.com_72f6cc3a | 860ms'
+- alterId: 0
+  cipher: auto
+  name: '[NoMoreWalls] 🇭🇰 香港 | HKG 2 | 312ms'
+  port: 1270
+  server: 157.254.25.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '[freeSub] D🔴🇭🇰hos[🧩🎵🎮✈️]_dokng.com_72f6cc3a | 876ms'
   password: null
   port: 443
   server: fan.240104.xyz
   tls: true
   type: http
   username: null
-- name: '[freeSub] D🔴🇭🇰hos_dokng.com_f050c4a1 | 945ms'
+- name: '[freeSub] D🔴🇭🇰hos_dokng.com_f050c4a1 | 950ms'
   password: pLBgZ2mOWDopvTI6CUWu5ZkI
   port: 31003
   server: 2.26.204.46
   type: socks5
   username: socks
-- name: '[freeSub] C🟠🇭🇰hos_dokng.com_77cc46e4 | 2005ms'
-  password: '6666'
-  port: 6666
-  server: 8.210.222.7
-  type: socks5
-  username: '6666'
-- name: '[freeSub] A🟢🇹🇼res[🤖💬🧩🎵]_dokng.com_27a9d57e | 3945ms'
+- name: '[ermaozi] 🇭🇰 香港 | HKG | 1060ms'
+  server: 103.238.227.211
+  port: 21003
+  type: vless
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+  tls: true
+  reality-opts:
+    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
+    short-id: eb9539689690d35c
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: '[ermaozi] 🇭🇰 香港 | HKG 2 | 1071ms'
+  server: 103.238.227.211
+  port: 21004
+  type: vless
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+  tls: true
+  reality-opts:
+    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
+    short-id: 2f34703f16523c80
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: '[freeSub] A🟢🇹🇼res[🤖💬🧩🎵]_dokng.com_27a9d57e | 837ms'
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 1443
   server: twmoon1-cdn-route.couldflare-cdn.com
@@ -479,83 +510,131 @@ proxies:
   type: http
   username: mrwdfNTD8M79LCukCieldrqZWqs=
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #1 | 395ms'
-  password: '123456'
-  port: 5555
-  server: 8.209.245.25
-  type: ss
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #19 | 411ms'
-  password: '123456'
-  port: 5555
-  server: 8.209.221.90
-  type: ss
-- name: '[roosterkid] 🇯🇵[openproxylist.com] vmess-JP | 516ms'
-  type: vmess
-  server: 168.110.63.247
-  port: 8081
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /vless
-    headers: {}
-- name: '[freeSub] D🔴🇯🇵mob[🤖💬🔮🎵]_dokng.com_52ae6d18 | 572ms'
-  port: 443
-  server: fan.571589.xyz
-  sni: fan.571589.xyz
-  tls: true
-  type: http
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #4 | 582ms'
-  password: '123456'
-  port: 5555
-  server: 8.216.18.167
-  type: ss
-- name: '[ermaozi] 🇯🇵JP_1|4.3MB/s | 635ms'
-  port: 443
-  server: 18.182.134.122
-  skip-cert-verify: true
-  tls: true
-  type: http
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #14 | 1546ms'
-  password: '123456'
-  port: 5555
-  server: 8.216.9.217
-  type: ss
-- name: '[freeSub] D🔴🇯🇵hos[🎵]_dokng.com_736d60c9 | 1680ms'
-  password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.66
-  type: socks5
-  username: paZFN3JA
-- name: '[freeSub] D🔴🇯🇵hos_dokng.com_08b43c94 | 2324ms'
-  password: ZWCdC3C1
-  port: 42000
-  server: 103.248.150.166
-  type: socks5
-  username: x0dM1dTw
-- name: '[freeSub] D🔴🇯🇵hos_dokng.com_f7ab4083 | 2593ms'
-  password: J5rM2xL9
-  port: 42000
-  server: 103.248.150.238
-  type: socks5
-  username: tB4vN7qP
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #20 | 3532ms'
+  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #20 | 355ms'
   password: '123456'
   port: 5555
   server: 8.216.17.189
   type: ss
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #9 | 3791ms'
+  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #1 | 564ms'
+  password: '123456'
+  port: 5555
+  server: 8.209.245.25
+  type: ss
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #10 | 582ms'
   password: '123456'
   port: 5555
   server: 8.216.15.30
   type: ss
-- name: '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 670ms'
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #19 | 598ms'
+  password: '123456'
+  port: 5555
+  server: 8.209.221.90
+  type: ss
+- name: '[NoMoreWalls] 🇯🇵JP_1|3.6MB/s | 627ms'
+  port: 443
+  server: 18.182.134.122
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: '[ermaozi] 🇯🇵JP_1|2.6MB/s | 739ms'
+  password: ZWCdC3C1
+  port: 42000
+  server: 103.248.150.166
+  type: socks5
+  username: x0dM1dTw
+- name: '[freeSub] D🔴🇯🇵mob[🤖💬🔮🎵]_dokng.com_52ae6d18 | 765ms'
+  port: 443
+  server: fan.571589.xyz
+  sni: fan.571589.xyz
+  tls: true
+  type: http
+- name: '[AutoMerge] 🇯🇵JP_3|1.8MB/s | 782ms'
+  password: J5rM2xL9
+  port: 42000
+  server: 103.248.150.238
+  type: socks5
+  username: tB4vN7qP
+- name: '[AutoMerge] 🇯🇵JP_2|4.0MB/s|R002-260618 | 806ms'
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.66
+  sub_tag: R002-260618
+  type: socks5
+  udp: true
+  username: paZFN3JA
+  x-toolall-mihomo: true
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #12 | 918ms'
+  password: '123456'
+  port: 5555
+  server: 8.216.18.170
+  type: ss
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... | 968ms'
+  password: '123456'
+  port: 5555
+  server: 8.211.174.60
+  type: ss
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #2 | 982ms'
+  password: '123456'
+  port: 5555
+  server: 8.216.16.102
+  type: ss
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #9 | 1335ms'
+  password: '123456'
+  port: 5555
+  server: 8.216.9.42
+  type: ss
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #3 | 1430ms'
+  password: '123456'
+  port: 5555
+  server: 8.216.9.151
+  type: ss
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #16 | 1757ms'
+  password: '123456'
+  port: 5555
+  server: 8.216.14.94
+  type: ss
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #17 | 2020ms'
+  password: '123456'
+  port: 6666
+  server: 8.216.7.10
+  type: ss
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #5 | 2150ms'
+  password: '123456'
+  port: 5555
+  server: 8.216.14.14
+  type: ss
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #15 | 2858ms'
+  password: '123456'
+  port: 5555
+  server: 8.216.9.217
+  type: ss
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #18 | 3866ms'
+  password: '123456'
+  port: 5555
+  server: 47.74.18.249
+  type: ss
+- name: '[ermaozi] 🇰🇷 韩国 | KOR 2 | 581ms'
+  server: 43.200.1.210
+  port: 443
+  type: trojan
+  password: 31591f6d-a620-4d78-80c1-a2c1625f8192
+  sni: 43.200.1.210
+  skip-cert-verify: true
+  udp: true
+- name: '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 600ms'
   network: ws
   port: 25555
   server: 152.69.226.63
@@ -564,40 +643,97 @@ proxies:
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     path: /
+- name: '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 2597ms'
+  port: 1080
+  server: 183.106.215.208
+  type: socks5
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #7 | 398ms'
+  network: ws
+  port: 443
+  server: www.hltv.org
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #1 | 502ms'
+  network: ws
+  port: 443
+  server: cu.877774.xyz
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1626... | 548ms'
+  name: '[ermaozi] 🇸🇬 新加坡2|@ripaojiedian | 537ms'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 91.124.168.9
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1626... | 575ms'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.142.9
   type: ss
-- name: '[roosterkid] 🇸🇬[openproxylist.com] ss-SG | 552ms'
-  type: ss
-  server: 91.124.168.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 581ms'
+  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 592ms'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.106.74
   type: ss
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1 | 589ms'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.74
-  type: ss
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2 | 641ms'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.47
-  type: ss
+- name: '[roosterkid] 🇸🇬[openproxylist.com] vless-SG (3) | 735ms'
+  type: vless
+  server: 213.35.126.38
+  port: 443
+  uuid: 9744a73b-359d-4524-818d-0935f015692c
+  encryption: none
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 213.35.126.38
+- alterId: 0
+  cipher: auto
+  name: '[ermaozi] 🇸🇬 新加坡|@ripaojiedian 2 | 736ms'
+  port: 11371
+  server: 91.124.168.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '[ermaozi] 🇸🇬 新加坡 | SGP | 846ms'
+  server: 217.142.185.237
+  port: 2053
+  type: vless
+  uuid: 5c03c190-b7e7-40ee-bdff-df71a1be8e29
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 217.142.185.237
+  udp: true
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #4 | 648ms'
+  name: '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #5 | 925ms'
   network: ws
   port: 443
   server: 104.18.37.154
@@ -609,13 +745,21 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
     path: /
+- name: '[ermaozi] 🇸🇬SG_4|2.3MB/s | 990ms'
+  port: 9443
+  server: 149.88.99.209
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #2 | 656ms'
+  name: '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #2 | 1012ms'
   network: ws
   port: 443
-  server: 172.66.0.172
+  server: 172.64.150.17
   servername: xx.jimobenpao.com
   tls: true
   type: vless
@@ -624,43 +768,10 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
     path: /
-- name: '[ermaozi] 🇸🇬 新加坡 | SGP #2 | 725ms'
-  network: ws
-  port: 443
-  server: 158.178.233.216
-  tls: false
-  type: vless
-  udp: true
-  uuid: 1b03a5f0-46c7-4e33-a019-6412935d58ef
-  ws-opts:
-    headers:
-      Host: 158.178.233.216
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '[ermaozi] 🇸🇬 新加坡|@ripaojiedian 2 | 762ms'
-  port: 11371
-  server: 91.124.168.6
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: '[freeSub] U⚪🇸🇬ukn[🤖💬📺🎵]_dokng.com_903162eb | 984ms'
-  password: ''
-  port: 9443
-  server: 149.88.99.209
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #7 | 1215ms'
+  name: '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #8 | 1012ms'
   network: ws
   port: 443
   server: 162.159.153.209
@@ -672,23 +783,44 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
     path: /
-- name: '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_28bb63c3 | 1248ms'
-  port: 443
-  server: 154.26.139.14
-  skip-cert-verify: true
-  sni: 154.26.139.14
-  tls: true
-  type: http
-- name: '[freeSub] D🔴🇸🇬hos_dokng.com_c8c444fd | 1253ms'
+- name: '[ermaozi] 🇸🇬SG_3|1.5MB/s | 1082ms'
   password: c0a34a
   port: 62000
   server: 66.80.2.252
   type: socks5
   username: usereb7d
+- name: '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_185196af | 1222ms'
+  port: 443
+  server: 154.26.139.24
+  skip-cert-verify: true
+  tls: true
+  type: http
+- client-fingerprint: chrome
+  name: '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #6 | 1613ms'
+  network: ws
+  port: 443
+  server: www.garmin.com
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- name: '[roosterkid] 🇸🇬[openproxylist.com] vless-SG (2) | 2140ms'
+  type: vless
+  server: specialforces.asia
+  port: 443
+  uuid: ced310d4-b55a-484a-a048-7d5151347c55
+  encryption: none
+  tls: true
+  servername: m.zoom.us
+  skip-cert-verify: true
 - alpn:
   - h2
   client-fingerprint: chrome
-  name: '[freeSub] C🟠🇸🇬hos[✈️🐙🔍]_dokng.com_b6ad1b75 | 1355ms'
+  name: '[freeSub] C🟠🇸🇬hos[✈️🐙🔍]_dokng.com_b6ad1b75 | 2268ms'
   network: ws
   port: 2096
   server: news.zoom.us
@@ -701,61 +833,6 @@ proxies:
       Host: specialforces.asia
     path: /
   x-toolall-mihomo: true
-- name: '[ermaozi] 🇸🇬 新加坡 | SGP #1 | 1451ms'
-  network: ws
-  port: 8443
-  server: 138.2.100.146
-  tls: false
-  type: vless
-  udp: true
-  uuid: 4e45bb9e-df5c-430d-8204-d43b12ae528a
-  ws-opts:
-    headers:
-      Host: 138.2.100.146
-    path: /
-- client-fingerprint: chrome
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #5 | 1652ms'
-  network: ws
-  port: 443
-  server: www.garmin.com
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... | 2725ms'
-  network: ws
-  port: 443
-  server: cu.877774.xyz
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #3 | 3802ms'
-  network: ws
-  port: 443
-  server: icook.hk
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
 - name: '[freeSub#001] A🟢🇹🇼res[🤖💬🧩🎵]_dokng.com_1eb50e96'
   password: 2902c46c8493
   port: 443
@@ -765,10 +842,6 @@ proxies:
   type: anytls
   udp: true
   x-toolall-mihomo: true
-- name: '[freeSub#004] D🔴🇰🇷hos_dokng.com_e6634bb5'
-  port: 1080
-  server: 183.106.215.208
-  type: socks5
 - name: '[freeSub#035] A🟢🇹🇼res[🤖💬🧩🎞️]_dokng.com_1b8d3f0c'
   password: 0324fbc29561
   port: 443
@@ -801,6 +874,13 @@ proxies:
   type: vless
   uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
   x-toolall-mihomo: true
+- name: '[freeSub#182] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_28bb63c3'
+  port: 443
+  server: 154.26.139.14
+  skip-cert-verify: true
+  sni: 154.26.139.14
+  tls: true
+  type: http
 - name: '[freeSub#183] C🟠🇹🇭hos_dokng.com_c1861ee5'
   password: 4bnDELxq
   port: 62000
@@ -820,12 +900,6 @@ proxies:
   type: vless
   uuid: a5d47cbf-5cc7-4054-a4af-9db90eb080f1
   x-toolall-mihomo: true
-- name: '[freeSub#212] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_185196af'
-  port: 443
-  server: 154.26.139.24
-  skip-cert-verify: true
-  tls: true
-  type: http
 - name: '[freeSub#216] D🔴🇹🇭hos[🎮]_dokng.com_bf81894b'
   password: 1pB7HV6u
   port: 42000
@@ -936,6 +1010,12 @@ proxies:
   server: 8.210.165.193
   type: socks5
   username: '888888'
+- name: '[freeSub#283] C🟠🇭🇰hos_dokng.com_77cc46e4'
+  password: '6666'
+  port: 6666
+  server: 8.210.222.7
+  type: socks5
+  username: '6666'
 - name: '[NoMoreWalls#052] 🇸🇬[www.v2nodes.com] vless-SG-3...'
   network: ws
   port: 443
@@ -961,22 +1041,27 @@ proxies:
       Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
     path: /
 - alpn:
-  - h2
+  - http/1.1
   client-fingerprint: chrome
-  name: '[NoMoreWalls#066] 🇸🇬[www.v2nodes.com] vless-SG-1...'
+  name: '[NoMoreWalls#068] 🇸🇬[www.v2nodes.com] vless-SG-1... #3'
+  network: ws
   port: 443
-  server: specialforces.asia
-  servername: m.zoom.us
+  server: 172.66.0.172
+  servername: xx.jimobenpao.com
   tls: true
   type: vless
-  uuid: ced310d4-b55a-484a-a048-7d5151347c55
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '[NoMoreWalls#072] 🇸🇬[www.v2nodes.com] vless-SG-1... #7'
+  name: '[NoMoreWalls#069] 🇸🇬[www.v2nodes.com] vless-SG-1... #4'
   network: ws
   port: 443
-  server: www.hltv.org
+  server: icook.hk
   servername: xx.jimobenpao.com
   tls: true
   type: vless
@@ -1017,28 +1102,10 @@ proxies:
   server: 38.207.142.92
   type: ss
 - cipher: aes-256-gcm
-  name: '[NoMoreWalls#169] 🇯🇵[www.v2nodes.com] ss-JP-1625...'
+  name: '[NoMoreWalls#173] 🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
   password: '123456'
   port: 5555
-  server: 8.211.174.60
-  type: ss
-- cipher: aes-256-gcm
-  name: '[NoMoreWalls#171] 🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
-  password: '123456'
-  port: 5555
-  server: 8.216.16.102
-  type: ss
-- cipher: aes-256-gcm
-  name: '[NoMoreWalls#172] 🇯🇵[www.v2nodes.com] ss-JP-1625... #3'
-  password: '123456'
-  port: 5555
-  server: 8.216.9.151
-  type: ss
-- cipher: aes-256-gcm
-  name: '[NoMoreWalls#174] 🇯🇵[www.v2nodes.com] ss-JP-1625... #5'
-  password: '123456'
-  port: 5555
-  server: 8.216.14.14
+  server: 8.216.18.167
   type: ss
 - cipher: aes-256-gcm
   name: '[NoMoreWalls#175] 🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
@@ -1059,22 +1126,10 @@ proxies:
   server: 8.216.18.189
   type: ss
 - cipher: aes-256-gcm
-  name: '[NoMoreWalls#178] 🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
-  password: '123456'
-  port: 5555
-  server: 8.216.9.42
-  type: ss
-- cipher: aes-256-gcm
   name: '[NoMoreWalls#180] 🇯🇵[www.v2nodes.com] ss-JP-1625... #11'
   password: '123456'
   port: 5555
   server: 8.216.6.19
-  type: ss
-- cipher: aes-256-gcm
-  name: '[NoMoreWalls#181] 🇯🇵[www.v2nodes.com] ss-JP-1625... #12'
-  password: '123456'
-  port: 5555
-  server: 8.216.18.170
   type: ss
 - cipher: aes-256-gcm
   name: '[NoMoreWalls#183] 🇯🇵[www.v2nodes.com] ss-JP-1625... #13'
@@ -1087,24 +1142,6 @@ proxies:
   password: '123456'
   port: 5555
   server: 47.74.17.125
-  type: ss
-- cipher: aes-256-gcm
-  name: '[NoMoreWalls#186] 🇯🇵[www.v2nodes.com] ss-JP-1625... #16'
-  password: '123456'
-  port: 5555
-  server: 8.216.14.94
-  type: ss
-- cipher: aes-256-gcm
-  name: '[NoMoreWalls#187] 🇯🇵[www.v2nodes.com] ss-JP-1625... #17'
-  password: '123456'
-  port: 6666
-  server: 8.216.7.10
-  type: ss
-- cipher: aes-256-gcm
-  name: '[NoMoreWalls#188] 🇯🇵[www.v2nodes.com] ss-JP-1625... #18'
-  password: '123456'
-  port: 5555
-  server: 47.74.18.249
   type: ss
 - cipher: aes-256-gcm
   name: '[NoMoreWalls#195] 🇲🇾[www.v2nodes.com] ss-MY-1625...'
@@ -1189,20 +1226,30 @@ proxies:
   server: 3.35.55.153
   type: ss
   udp: true
-- name: 🇹🇼 Taiwan 01
-  type: hysteria2
-  server: 103.115.109.49
+- name: '[ermaozi#022] 🇸🇬 新加坡 | SGP #1'
+  network: ws
+  port: 8443
+  server: 138.2.100.146
+  tls: false
+  type: vless
+  udp: true
+  uuid: 4e45bb9e-df5c-430d-8204-d43b12ae528a
+  ws-opts:
+    headers:
+      Host: 138.2.100.146
+    path: /
+- name: '[ermaozi#023] 🇸🇬 新加坡 | SGP #2'
+  network: ws
   port: 443
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https
-  skip-cert-verify: true
-- name: 🇭🇰 Hong Kong 01
-  type: hysteria2
-  server: 202.146.222.29
-  port: 443
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 202.146.222.29
-  skip-cert-verify: true
+  server: 158.178.233.216
+  tls: false
+  type: vless
+  udp: true
+  uuid: 1b03a5f0-46c7-4e33-a019-6412935d58ef
+  ws-opts:
+    headers:
+      Host: 158.178.233.216
+    path: /
 - type: anytls
   name: 🇹🇼TW台湾丨yoyapai.com
   server: rtifgjdr.df6h451rh.xin
@@ -1746,474 +1793,13 @@ proxies:
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
     short-id: 361d0dd59c70516f
-- name: 🇯🇵JP_41|676KB/s|B007-260618 [0032af7b15b0]
-  client-fingerprint: chrome
-  password: UX82473651
+- name: 🇭🇰 HK hysteria2-2074642012
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
-  server: logical-kodiak.otter826.click
-  skip-cert-verify: false
-  sub_tag: B007-260618
-  type: trojan
-  udp: true
-  network: tcp
-  sni: logical-kodiak.otter826.click
-- name: 🇯🇵JP_79|642KB/s|A004-260618 [15ea083ee749]
-  alterId: 0
-  cipher: auto
-  network: raw
-  port: 1270
-  server: 136.176.200.17
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
-- name: 🇰🇷KR_12|541KB/s|M003-260806 [1ab2434080f9]
-  alterId: 0
-  cipher: auto
-  network: ws
-  port: 80
-  server: 132.145.80.230
-  skip-cert-verify: false
-  sub_tag: M003-260806
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  ws-opts:
-    headers:
-      Host: 132.145.80.230
-    path: /cctv13.m3u8
-  xudp: true
-  packet-encoding: xudp
-  servername: 132.145.80.230
-- name: 🇯🇵JP_36|649KB/s|A004-260618 [1f764f58ae8a]
-  alterId: 0
-  cipher: auto
-  network: raw
-  port: 11371
-  server: 136.176.200.6
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
-- name: 🇯🇵JP_45|744KB/s|F003-260618 [269ba763de36]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 136.176.200.18
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- name: 🇯🇵JP_92|651KB/s|M003-260806 [27e2facae3f2]
-  client-fingerprint: chrome
-  network: tcp
-  password: F3NzMNuYnG7akU2mSlBY
-  port: 8443
-  server: 193.123.160.109
+  server: 202.146.222.29
   skip-cert-verify: true
-  sub_tag: M003-260806
-  type: trojan
-  udp: true
-- name: 🇯🇵JP_89|818KB/s|A004-260618 [2d65d1243cf2]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.47.148.27
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: 🇸🇬SG_10|522KB/s|A004-260618 [302d371dd5d8]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 217.119.143.20
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: 🇸🇬SG_3|524KB/s|F003-260618 [325d2306a02c]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 164.37.216.9
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- name: 🇸🇬SG_12|522KB/s|A004-260618 [36617e67d0c6]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 147.136.86.18
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: 🇯🇵JP_64|755KB/s|A004-260618 [3aba00d81d76]
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 11371
-  server: 82.47.148.15
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
-- name: 🇯🇵JP_21|734KB/s|C001-260618 [40a0c43ccb10]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 136.176.200.9
-  sub_tag: C001-260618
-  type: ss
-  udp: true
-- name: 🇯🇵JP_49|788KB/s|A004-260618 [426d84de95a5]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 163.8.44.18
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: 🇯🇵JP_27|693KB/s|A001-260618 [4a4bc39bc62e]
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 1270
-  server: 163.8.44.8
-  skip-cert-verify: false
-  sub_tag: A001-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
-- name: 🇸🇬SG_6|524KB/s|A004-260618 [52f1a1bed831]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 147.136.86.9
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: 🇭🇰HK_4|535KB/s|A004-260618 [550cb4940160]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 87.83.171.18
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: 🇯🇵JP_96|780KB/s|M003-260806 [586c6429ee2f]
-  cipher: aes-256-gcm
-  password: '123456'
-  port: 5555
-  server: 8.216.3.83
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- name: 🇯🇵JP_65|628KB/s|A004-260618 [5885ddb18355]
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 1270
-  server: 82.47.148.17
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
-- name: 🇸🇬SG_4|529KB/s|M003-260806 [59f79578a1d7]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 87.229.48.9
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- name: 🇸🇬SG_15|516KB/s|A004-260618 [5b5619493f72]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 217.119.143.11
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: 🇯🇵JP_39|700KB/s|A004-260618 [5e9c9cca9812]
-  alterId: 0
-  cipher: auto
-  network: ws
-  port: 8880
-  server: 161.33.20.255
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: false
-  type: vmess
-  udp: true
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  ws-opts:
-    headers:
-      Host: 161.33.20.255
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-  xudp: true
-  packet-encoding: xudp
-  servername: 161.33.20.255
-- name: 🇯🇵JP_90|835KB/s|A004-260618 [628946b20f24]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.47.148.9
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: 🇯🇵JP_61|672KB/s|A004-260618 [68830f0a160f]
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 1270
-  server: 82.47.148.8
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
-- name: 🇯🇵JP_37|636KB/s|A004-260618 [68abc71848dd]
-  alterId: 0
-  cipher: auto
-  network: raw
-  port: 11371
-  server: 136.176.200.15
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
-- name: 🇯🇵JP_59|692KB/s|P002-260618 [6d155312b3ea]
-  alterId: 0
-  cipher: auto
-  port: 1270
-  server: 163.8.44.17
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  udp: true
-  network: tcp
-  servername: xmfhlpy.com
-- name: 🇯🇵JP_48|641KB/s|A004-260618 [7164ca6b751c]
-  alterId: 0
-  cipher: auto
-  network: raw
-  port: 1270
-  server: 136.176.200.8
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
-- name: 🇯🇵JP_44|701KB/s|C001-260618 [872bf3992b0c]
-  alterId: 0
-  cipher: auto
-  port: 11371
-  server: 82.47.148.24
-  skip-cert-verify: true
-  sub_tag: C001-260618
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  udp: true
-  network: tcp
-  servername: xmfhlpy.com
-- name: 🇯🇵JP_76|767KB/s|A004-260618 [87614e449974]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.103.207
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: 🇯🇵JP_60|667KB/s|A004-260618 [876a29701107]
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 11371
-  server: 82.47.148.6
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
-- name: 🇯🇵JP_73|764KB/s|B007-260618 [8d6699ac4621]
-  cipher: aes-256-gcm
-  password: '123456'
-  port: 5555
-  server: 8.216.11.25
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- name: 🇸🇬SG_9|512KB/s|A004-260618 [9404c5e2ae2b]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 164.37.216.18
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: 🇯🇵JP_62|684KB/s|A004-260618 [95aa42d66d7b]
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 1270
-  server: 82.47.148.35
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
-- name: 🇯🇵JP_55|698KB/s|A004-260618 [9a7dc324640d]
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 11371
-  server: 82.47.148.33
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
-- name: 🇰🇷KR_11|528KB/s|A004-260618 [b15207ff264e]
-  alterId: 0
-  cipher: auto
-  network: raw
-  port: 800
-  server: 129.154.61.196
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: false
-  type: vmess
-  udp: true
-  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
-  xudp: true
-  packet-encoding: xudp
-- name: 🇰🇷KR_7|543KB/s|B007-260618 [b85834bcdeab]
-  cipher: aes-256-cfb
-  password: 1234!@#$
-  port: 1774
-  server: 49.254.204.133
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- name: 🇯🇵JP_91|810KB/s|A004-260618 [cc87f908fc3a]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.47.148.18
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: 🇯🇵JP_63|710KB/s|A004-260618 [d27efd7f9212]
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 1270
-  server: 82.47.148.26
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
-- name: 🇯🇵JP_82|677KB/s|A004-260618 [d82f85d321f7]
-  alterId: 0
-  cipher: auto
-  network: ws
-  port: 80
-  server: 168.138.43.75
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  ws-opts:
-    headers:
-      Host: jp01.a0a.xyz
-    path: /cctv13.m3u8
-  xudp: true
-  packet-encoding: xudp
-- name: 🇯🇵JP_31|718KB/s|A004-260618 [dfe9d78ddcae]
-  client-fingerprint: chrome
-  network: tcp
-  password: UX82473651
-  port: 443
-  server: 94.177.131.173
-  skip-cert-verify: true
-  sni: logical-kodiak.otter826.click
-  sub_tag: A004-260618
-  type: trojan
-  udp: true
-- name: 🇸🇬SG_7|523KB/s|C001-260618 [ece57f5b49ed]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 95.134.118.18
-  sub_tag: C001-260618
-  type: ss
-  udp: true
-- name: 🇯🇵JP_23|673KB/s|A001-260618 [f41514608274]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 163.8.44.9
-  sub_tag: A001-260618
-  type: ss
-  udp: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25f0%259f%2587%25a8%25f0%259f%2587%25b3
+  type: hysteria2
 - name: 🇭🇰 HK hysteria2-1857072036
   password: b0917015b656b3dd2286b5633af0c5c1
   port: 50160
@@ -2340,6 +1926,13 @@ proxies:
   type: vless
   udp: true
   uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+- name: 🇹🇼 TW hysteria2-1853331426
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 103.115.109.49
+  skip-cert-verify: true
+  sni: https%3a%2f%2ft.me%2foneclickvpnkeys
+  type: hysteria2
 - name: 🇹🇼 TW hysteria2-1828372303
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
@@ -2369,6 +1962,27 @@ proxies:
   skip-cert-verify: true
   sni: bing.com%2525252cjp
   type: hysteria2
+- cipher: aes-256-gcm
+  name: 🇯🇵 JP shadowsocks-2205943000
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.103.207
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵 JP shadowsocks-2213886458
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.47.148.27
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵 JP shadowsocks-2178648967
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 163.8.44.18
+  type: ss
+  udp: true
 - cipher: chacha20-ietf-poly1305
   name: 🇯🇵 JP shadowsocks-2236683079
   password: rTAXUE1Txj2TDUAV6OCwWw
@@ -2376,11 +1990,32 @@ proxies:
   server: 104.105.137.70
   type: ss
   udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵 JP shadowsocks-2174909785
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 136.176.200.18
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵 JP shadowsocks-2169787297
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 136.176.200.9
+  type: ss
+  udp: true
 - cipher: chacha20-ietf-poly1305
   name: 🇯🇵 JP shadowsocks-2228901802
   password: rTAXUE1Txj2TDUAV6OCwWw
   port: 1081
   server: jp.sth-outline.giize.com
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵 JP shadowsocks-2170321900
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 163.8.44.9
   type: ss
   udp: true
 - client-fingerprint: random
@@ -2514,6 +2149,171 @@ proxies:
   type: vless
   udp: true
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵 JP vmess-2188577023
+  network: tcp
+  port: 11371
+  server: 82.47.148.33
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵 JP vmess-2193757721
+  network: tcp
+  port: 1270
+  server: 82.47.148.26
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵 JP vmess-2179705696
+  network: tcp
+  port: 11371
+  server: 82.47.148.24
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵 JP vmess-2186350076
+  network: tcp
+  port: 1270
+  server: 163.8.44.17
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵 JP vmess-2184830604
+  network: tcp
+  port: 1270
+  server: 82.47.148.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵 JP vmess-2193757722
+  network: tcp
+  port: 1270
+  server: 82.47.148.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵 JP vmess-2174593266
+  network: tcp
+  port: 1270
+  server: 163.8.44.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵 JP vmess-2170337371
+  network: tcp
+  port: 11371
+  server: 136.176.200.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵 JP vmess-2174593273
+  network: tcp
+  port: 1270
+  server: 136.176.200.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵 JP vmess-2176188993
+  network: raw
+  port: 11371
+  server: 136.176.200.15
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵 JP vmess-2075662569
+  network: ws
+  port: 8880
+  server: 161.33.20.255
+  type: vmess
+  udp: true
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵 JP vmess-2181972851
+  network: tcp
+  port: 11371
+  server: 82.47.148.6
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵 JP vmess-2184830584
+  network: tcp
+  port: 11371
+  server: 82.47.148.15
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵 JP vmess-2205743620
+  network: tcp
+  port: 1270
+  server: 136.176.200.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: 🇯🇵 JP hysteria2-2128485259
   password: u63SxILNwtrQZ7Y1ZrFaZfsA
   port: 8443
@@ -2706,16 +2506,6 @@ proxies:
   type: vless
   udp: true
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-- name: 🇯🇵 JP vless-2226641607
-  network: ws
-  port: 443
-  server: 172.64.150.17
-  servername: xx.jimobenpao.com
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
 - client-fingerprint: chrome
   name: 🇯🇵 JP vless-2069911775
   network: ws
@@ -2776,6 +2566,27 @@ proxies:
   type: vless
   udp: true
   uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵 JP vmess-2025738264
+  network: ws
+  port: 8081
+  server: 168.110.63.247
+  type: vmess
+  udp: true
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵 JP vmess-2182411456
+  network: tcp
+  port: 1270
+  server: 82.47.148.35
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: 🇯🇵 JP vmess-2171045208
@@ -2976,6 +2787,15 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
+  name: 🇰🇷 KR vmess-2074037224
+  network: raw
+  port: 800
+  server: 129.154.61.196
+  type: vmess
+  udp: true
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+- alterId: 0
+  cipher: auto
   name: 🇰🇷 KR vmess-2169848516
   network: tcp
   port: 1270
@@ -3050,6 +2870,20 @@ proxies:
   skip-cert-verify: true
   sni: www.bing.com%252csg
   type: hysteria2
+- cipher: aes-256-gcm
+  name: 🇸🇬 SG shadowsocks-2208015668
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 164.37.216.18
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇸🇬 SG shadowsocks-2202376708
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 147.136.86.9
+  type: ss
+  udp: true
 - cipher: rc4-md5
   name: 🇸🇬 SG shadowsocks-1870576189
   password: 14fFPrbezE3HDZzsMOr6
@@ -3199,6 +3033,75 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   server: 178.83.114.52
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇸🇬 SG vless-2182236314
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 178.83.114.88
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇸🇬 SG vless-2150056223
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
+    short-id: 3694f3a8e358a29d
+  server: 66.90.116.135
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇸🇬 SG vless-2194716706
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 178.83.114.25
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  name: 🇸🇬 SG vless-2221093772
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: ea6ODQW7vOyKr7Xz9fp1hkHIQr-IiR1Id97kocOE4js
+    short-id: 61c7ad85793e9bb4
+  server: 203.27.106.51
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: e75a9a41-8a5b-4856-b374-cba1b4e31c38
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇸🇬 SG vless-2196959727
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 149.88.107.38
   servername: cloudflare.com
   tls: true
   type: vless
@@ -5972,49 +5875,58 @@ proxy-groups:
   - 🇸🇬 新加坡 23 | clashfree.cc
   - 🇸🇬 新加坡 24 | clashfree.cc
   - 🇸🇬 新加坡 25 | clashfree.cc
-  - '[freeSub] D🔴🇭🇰hos[🧩🎵🎮✈️]_dokng.com_72f6cc3a | 860ms'
-  - '[freeSub] D🔴🇭🇰hos_dokng.com_f050c4a1 | 945ms'
-  - '[freeSub] C🟠🇭🇰hos_dokng.com_77cc46e4 | 2005ms'
-  - '[freeSub] A🟢🇹🇼res[🤖💬🧩🎵]_dokng.com_27a9d57e | 3945ms'
-  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #1 | 395ms'
-  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #19 | 411ms'
-  - '[roosterkid] 🇯🇵[openproxylist.com] vmess-JP | 516ms'
-  - '[freeSub] D🔴🇯🇵mob[🤖💬🔮🎵]_dokng.com_52ae6d18 | 572ms'
-  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #4 | 582ms'
-  - '[ermaozi] 🇯🇵JP_1|4.3MB/s | 635ms'
-  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #14 | 1546ms'
-  - '[freeSub] D🔴🇯🇵hos[🎵]_dokng.com_736d60c9 | 1680ms'
-  - '[freeSub] D🔴🇯🇵hos_dokng.com_08b43c94 | 2324ms'
-  - '[freeSub] D🔴🇯🇵hos_dokng.com_f7ab4083 | 2593ms'
-  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #20 | 3532ms'
-  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #9 | 3791ms'
-  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 670ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1626... | 548ms'
-  - '[roosterkid] 🇸🇬[openproxylist.com] ss-SG | 552ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 581ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1 | 589ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2 | 641ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #4 | 648ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #2 | 656ms'
-  - '[ermaozi] 🇸🇬 新加坡 | SGP #2 | 725ms'
-  - '[ermaozi] 🇸🇬 新加坡|@ripaojiedian 2 | 762ms'
-  - '[freeSub] U⚪🇸🇬ukn[🤖💬📺🎵]_dokng.com_903162eb | 984ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #7 | 1215ms'
-  - '[freeSub] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_28bb63c3 | 1248ms'
-  - '[freeSub] D🔴🇸🇬hos_dokng.com_c8c444fd | 1253ms'
-  - '[freeSub] C🟠🇸🇬hos[✈️🐙🔍]_dokng.com_b6ad1b75 | 1355ms'
-  - '[ermaozi] 🇸🇬 新加坡 | SGP #1 | 1451ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #5 | 1652ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... | 2725ms'
-  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #3 | 3802ms'
+  - '[NoMoreWalls] 🇭🇰 香港 | HKG 2 | 312ms'
+  - '[freeSub] D🔴🇭🇰hos[🧩🎵🎮✈️]_dokng.com_72f6cc3a | 876ms'
+  - '[freeSub] D🔴🇭🇰hos_dokng.com_f050c4a1 | 950ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG | 1060ms'
+  - '[ermaozi] 🇭🇰 香港 | HKG 2 | 1071ms'
+  - '[freeSub] A🟢🇹🇼res[🤖💬🧩🎵]_dokng.com_27a9d57e | 837ms'
+  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #20 | 355ms'
+  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #1 | 564ms'
+  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #10 | 582ms'
+  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #19 | 598ms'
+  - '[NoMoreWalls] 🇯🇵JP_1|3.6MB/s | 627ms'
+  - '[ermaozi] 🇯🇵JP_1|2.6MB/s | 739ms'
+  - '[freeSub] D🔴🇯🇵mob[🤖💬🔮🎵]_dokng.com_52ae6d18 | 765ms'
+  - '[AutoMerge] 🇯🇵JP_3|1.8MB/s | 782ms'
+  - '[AutoMerge] 🇯🇵JP_2|4.0MB/s|R002-260618 | 806ms'
+  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #12 | 918ms'
+  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... | 968ms'
+  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #2 | 982ms'
+  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #9 | 1335ms'
+  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #3 | 1430ms'
+  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #16 | 1757ms'
+  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #17 | 2020ms'
+  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #5 | 2150ms'
+  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #15 | 2858ms'
+  - '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1625... #18 | 3866ms'
+  - '[ermaozi] 🇰🇷 韩国 | KOR 2 | 581ms'
+  - '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... | 600ms'
+  - '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 2597ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #7 | 398ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #1 | 502ms'
+  - '[ermaozi] 🇸🇬 新加坡2|@ripaojiedian | 537ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1626... | 575ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 592ms'
+  - '[roosterkid] 🇸🇬[openproxylist.com] vless-SG (3) | 735ms'
+  - '[ermaozi] 🇸🇬 新加坡|@ripaojiedian 2 | 736ms'
+  - '[ermaozi] 🇸🇬 新加坡 | SGP | 846ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #5 | 925ms'
+  - '[ermaozi] 🇸🇬SG_4|2.3MB/s | 990ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #2 | 1012ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #8 | 1012ms'
+  - '[ermaozi] 🇸🇬SG_3|1.5MB/s | 1082ms'
+  - '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_185196af | 1222ms'
+  - '[ermaozi] 🇸🇬[www.v2nodes.com] vless-SG-1... #6 | 1613ms'
+  - '[roosterkid] 🇸🇬[openproxylist.com] vless-SG (2) | 2140ms'
+  - '[freeSub] C🟠🇸🇬hos[✈️🐙🔍]_dokng.com_b6ad1b75 | 2268ms'
   - '[freeSub#001] A🟢🇹🇼res[🤖💬🧩🎵]_dokng.com_1eb50e96'
-  - '[freeSub#004] D🔴🇰🇷hos_dokng.com_e6634bb5'
   - '[freeSub#035] A🟢🇹🇼res[🤖💬🧩🎞️]_dokng.com_1b8d3f0c'
   - '[freeSub#056] U⚪🇹🇼ukn[🤖💬🧩🎵]_dokng.com_73feb876'
   - '[freeSub#158] A🟢🇹🇭res[🤖💬🔮🧩]_dokng.com_9da11c97'
+  - '[freeSub#182] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_28bb63c3'
   - '[freeSub#183] C🟠🇹🇭hos_dokng.com_c1861ee5'
   - '[freeSub#195] D🔴🇯🇵hos[🤖💬🔮🧩]_dokng.com_22a68b76'
-  - '[freeSub#212] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_185196af'
   - '[freeSub#216] D🔴🇹🇭hos[🎮]_dokng.com_bf81894b'
   - '[freeSub#217] D🔴🇹🇭hos_dokng.com_4bf27ab1'
   - '[freeSub#222] D🔴🇹🇭hos_dokng.com_da6cca38'
@@ -6033,28 +5945,21 @@ proxy-groups:
   - '[freeSub#258] D🔴🇹🇭hos_dokng.com_3254c865'
   - '[freeSub#265] C🟠🇸🇬hos[🎮✈️🐙🔍]_dokng.com_ce284224'
   - '[freeSub#279] D🔴🇭🇰hos_dokng.com_c7ff13cd'
+  - '[freeSub#283] C🟠🇭🇰hos_dokng.com_77cc46e4'
   - '[NoMoreWalls#052] 🇸🇬[www.v2nodes.com] vless-SG-3...'
   - '[NoMoreWalls#054] 🇸🇬[www.v2nodes.com] vless-SG-2...'
-  - '[NoMoreWalls#066] 🇸🇬[www.v2nodes.com] vless-SG-1...'
-  - '[NoMoreWalls#072] 🇸🇬[www.v2nodes.com] vless-SG-1... #7'
+  - '[NoMoreWalls#068] 🇸🇬[www.v2nodes.com] vless-SG-1... #3'
+  - '[NoMoreWalls#069] 🇸🇬[www.v2nodes.com] vless-SG-1... #4'
   - '[NoMoreWalls#074] 🇸🇬[www.v2nodes.com] vless-SG-4...'
   - '[NoMoreWalls#075] 🇹🇭[www.v2nodes.com] vless-TH-1...'
   - '[NoMoreWalls#156] 🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
-  - '[NoMoreWalls#169] 🇯🇵[www.v2nodes.com] ss-JP-1625...'
-  - '[NoMoreWalls#171] 🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
-  - '[NoMoreWalls#172] 🇯🇵[www.v2nodes.com] ss-JP-1625... #3'
-  - '[NoMoreWalls#174] 🇯🇵[www.v2nodes.com] ss-JP-1625... #5'
+  - '[NoMoreWalls#173] 🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
   - '[NoMoreWalls#175] 🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
   - '[NoMoreWalls#176] 🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
   - '[NoMoreWalls#177] 🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
-  - '[NoMoreWalls#178] 🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
   - '[NoMoreWalls#180] 🇯🇵[www.v2nodes.com] ss-JP-1625... #11'
-  - '[NoMoreWalls#181] 🇯🇵[www.v2nodes.com] ss-JP-1625... #12'
   - '[NoMoreWalls#183] 🇯🇵[www.v2nodes.com] ss-JP-1625... #13'
   - '[NoMoreWalls#184] 🇯🇵[www.v2nodes.com] ss-JP-1625... #14'
-  - '[NoMoreWalls#186] 🇯🇵[www.v2nodes.com] ss-JP-1625... #16'
-  - '[NoMoreWalls#187] 🇯🇵[www.v2nodes.com] ss-JP-1625... #17'
-  - '[NoMoreWalls#188] 🇯🇵[www.v2nodes.com] ss-JP-1625... #18'
   - '[NoMoreWalls#195] 🇲🇾[www.v2nodes.com] ss-MY-1625...'
   - '[NoMoreWalls#236] 🇸🇬[www.v2nodes.com] trojan-SG-... #1'
   - '[NoMoreWalls#242] 🇲🇾[www.v2nodes.com] trojan-MY-...'
@@ -6065,8 +5970,8 @@ proxy-groups:
   - '[AutoMerge#006] 🇸🇬[www.v2nodes.com] vless-SG-1... #9'
   - '[ermaozi#020] 🇰🇷 韩国 | KOR #2'
   - '[ermaozi#021] 🇰🇷 韩国 | KOR #3'
-  - 🇹🇼 Taiwan 01
-  - 🇭🇰 Hong Kong 01
+  - '[ermaozi#022] 🇸🇬 新加坡 | SGP #1'
+  - '[ermaozi#023] 🇸🇬 新加坡 | SGP #2'
   - 🇹🇼TW台湾丨yoyapai.com
   - 🇭🇰HK香港丨yoyapai.com
   - 🇹🇼TW台湾丨yoyapai.com (2)
@@ -6107,47 +6012,7 @@ proxy-groups:
   - 🇭🇰HK香港丨yoyapai.com (9)
   - 🇯🇵JP日本丨yoyapai.com (4)
   - 🇸🇬SG新加坡丨yoyapai.com (3)
-  - 🇯🇵JP_41|676KB/s|B007-260618 [0032af7b15b0]
-  - 🇯🇵JP_79|642KB/s|A004-260618 [15ea083ee749]
-  - 🇰🇷KR_12|541KB/s|M003-260806 [1ab2434080f9]
-  - 🇯🇵JP_36|649KB/s|A004-260618 [1f764f58ae8a]
-  - 🇯🇵JP_45|744KB/s|F003-260618 [269ba763de36]
-  - 🇯🇵JP_92|651KB/s|M003-260806 [27e2facae3f2]
-  - 🇯🇵JP_89|818KB/s|A004-260618 [2d65d1243cf2]
-  - 🇸🇬SG_10|522KB/s|A004-260618 [302d371dd5d8]
-  - 🇸🇬SG_3|524KB/s|F003-260618 [325d2306a02c]
-  - 🇸🇬SG_12|522KB/s|A004-260618 [36617e67d0c6]
-  - 🇯🇵JP_64|755KB/s|A004-260618 [3aba00d81d76]
-  - 🇯🇵JP_21|734KB/s|C001-260618 [40a0c43ccb10]
-  - 🇯🇵JP_49|788KB/s|A004-260618 [426d84de95a5]
-  - 🇯🇵JP_27|693KB/s|A001-260618 [4a4bc39bc62e]
-  - 🇸🇬SG_6|524KB/s|A004-260618 [52f1a1bed831]
-  - 🇭🇰HK_4|535KB/s|A004-260618 [550cb4940160]
-  - 🇯🇵JP_96|780KB/s|M003-260806 [586c6429ee2f]
-  - 🇯🇵JP_65|628KB/s|A004-260618 [5885ddb18355]
-  - 🇸🇬SG_4|529KB/s|M003-260806 [59f79578a1d7]
-  - 🇸🇬SG_15|516KB/s|A004-260618 [5b5619493f72]
-  - 🇯🇵JP_39|700KB/s|A004-260618 [5e9c9cca9812]
-  - 🇯🇵JP_90|835KB/s|A004-260618 [628946b20f24]
-  - 🇯🇵JP_61|672KB/s|A004-260618 [68830f0a160f]
-  - 🇯🇵JP_37|636KB/s|A004-260618 [68abc71848dd]
-  - 🇯🇵JP_59|692KB/s|P002-260618 [6d155312b3ea]
-  - 🇯🇵JP_48|641KB/s|A004-260618 [7164ca6b751c]
-  - 🇯🇵JP_44|701KB/s|C001-260618 [872bf3992b0c]
-  - 🇯🇵JP_76|767KB/s|A004-260618 [87614e449974]
-  - 🇯🇵JP_60|667KB/s|A004-260618 [876a29701107]
-  - 🇯🇵JP_73|764KB/s|B007-260618 [8d6699ac4621]
-  - 🇸🇬SG_9|512KB/s|A004-260618 [9404c5e2ae2b]
-  - 🇯🇵JP_62|684KB/s|A004-260618 [95aa42d66d7b]
-  - 🇯🇵JP_55|698KB/s|A004-260618 [9a7dc324640d]
-  - 🇰🇷KR_11|528KB/s|A004-260618 [b15207ff264e]
-  - 🇰🇷KR_7|543KB/s|B007-260618 [b85834bcdeab]
-  - 🇯🇵JP_91|810KB/s|A004-260618 [cc87f908fc3a]
-  - 🇯🇵JP_63|710KB/s|A004-260618 [d27efd7f9212]
-  - 🇯🇵JP_82|677KB/s|A004-260618 [d82f85d321f7]
-  - 🇯🇵JP_31|718KB/s|A004-260618 [dfe9d78ddcae]
-  - 🇸🇬SG_7|523KB/s|C001-260618 [ece57f5b49ed]
-  - 🇯🇵JP_23|673KB/s|A001-260618 [f41514608274]
+  - 🇭🇰 HK hysteria2-2074642012
   - 🇭🇰 HK hysteria2-1857072036
   - 🇭🇰 HK hysteria2-2199597902
   - 🇭🇰 HK vless-2170321898
@@ -6159,12 +6024,19 @@ proxy-groups:
   - 🇭🇰 HK vmess-2171045209
   - 🇭🇰 HK vless-2181821095
   - 🇭🇰 HK vless-2155457302
+  - 🇹🇼 TW hysteria2-1853331426
   - 🇹🇼 TW hysteria2-1828372303
   - 🇹🇼 TW trojan-2213549175
   - 🇹🇼 TW hysteria2-1853331609
   - 🇯🇵 JP hysteria2-2170890825
+  - 🇯🇵 JP shadowsocks-2205943000
+  - 🇯🇵 JP shadowsocks-2213886458
+  - 🇯🇵 JP shadowsocks-2178648967
   - 🇯🇵 JP shadowsocks-2236683079
+  - 🇯🇵 JP shadowsocks-2174909785
+  - 🇯🇵 JP shadowsocks-2169787297
   - 🇯🇵 JP shadowsocks-2228901802
+  - 🇯🇵 JP shadowsocks-2170321900
   - 🇯🇵 JP vless-2190421517
   - 🇯🇵 JP vless-2056837088
   - 🇯🇵 JP vless-2194715703
@@ -6175,6 +6047,20 @@ proxy-groups:
   - 🇯🇵 JP vless-2232104092
   - 🇯🇵 JP vless-2196137162
   - 🇯🇵 JP vless-2232967210
+  - 🇯🇵 JP vmess-2188577023
+  - 🇯🇵 JP vmess-2193757721
+  - 🇯🇵 JP vmess-2179705696
+  - 🇯🇵 JP vmess-2186350076
+  - 🇯🇵 JP vmess-2184830604
+  - 🇯🇵 JP vmess-2193757722
+  - 🇯🇵 JP vmess-2174593266
+  - 🇯🇵 JP vmess-2170337371
+  - 🇯🇵 JP vmess-2174593273
+  - 🇯🇵 JP vmess-2176188993
+  - 🇯🇵 JP vmess-2075662569
+  - 🇯🇵 JP vmess-2181972851
+  - 🇯🇵 JP vmess-2184830584
+  - 🇯🇵 JP vmess-2205743620
   - 🇯🇵 JP hysteria2-2128485259
   - 🇯🇵 JP vless-2183559418
   - 🇯🇵 JP vless-2217998395
@@ -6195,12 +6081,13 @@ proxy-groups:
   - 🇯🇵 JP vless-2219643772
   - 🇯🇵 JP vless-2225901624
   - 🇯🇵 JP vless-2230131801
-  - 🇯🇵 JP vless-2226641607
   - 🇯🇵 JP vless-2069911775
   - 🇯🇵 JP vless-2199790519
   - 🇯🇵 JP vless-2223511707
   - 🇯🇵 JP vless-2170213989
   - 🇯🇵 JP vless-2041509420
+  - 🇯🇵 JP vmess-2025738264
+  - 🇯🇵 JP vmess-2182411456
   - 🇯🇵 JP vmess-2171045208
   - 🇰🇷 KR hysteria2-2206470857
   - 🇰🇷 KR shadowsocks-2233462664
@@ -6219,6 +6106,7 @@ proxy-groups:
   - 🇰🇷 KR vless-2212872178
   - 🇰🇷 KR vless-2207879745
   - 🇰🇷 KR vmess-2225658207
+  - 🇰🇷 KR vmess-2074037224
   - 🇰🇷 KR vmess-2169848516
   - 🇰🇷 KR vmess-2176774086
   - 🇰🇷 KR vmess-2227828203
@@ -6226,6 +6114,8 @@ proxy-groups:
   - 🇰🇷 KR shadowsocks-2175252826
   - 🇰🇷 KR vless-2207879751
   - 🇸🇬 SG hysteria2-2197508104
+  - 🇸🇬 SG shadowsocks-2208015668
+  - 🇸🇬 SG shadowsocks-2202376708
   - 🇸🇬 SG shadowsocks-1870576189
   - 🇸🇬 SG shadowsocks-2217879070
   - 🇸🇬 SG shadowsocks-2221321721
@@ -6240,6 +6130,11 @@ proxy-groups:
   - 🇸🇬 SG vless-2192590893
   - 🇸🇬 SG vless-2212209125
   - 🇸🇬 SG vless-2190421536
+  - 🇸🇬 SG vless-2182236314
+  - 🇸🇬 SG vless-2150056223
+  - 🇸🇬 SG vless-2194716706
+  - 🇸🇬 SG vless-2221093772
+  - 🇸🇬 SG vless-2196959727
   - 🇲🇾 MY vmess-2198576661
   - 🇲🇾 MY shadowsocks-2212706041
   - 🇲🇾 MY vmess-2218168363
