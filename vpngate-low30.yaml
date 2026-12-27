@@ -17,27 +17,87 @@ dns:
   default-nameserver:
   - 223.5.5.5
 proxies:
-- name: ⚡vless-2223511707
-  type: vless
-  server: 104.21.83.94
+- name: ⚡🇭🇰 022  | ⬇️ 11KB/s
+  type: vmess
+  server: 47.243.65.243
   port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  uuid: f23bb427c1f94373876c2f43e9f790f3
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: xx.jimobenpao.com
+  servername: lcv8v9l7oyamxxfz.v.3dns.vip
+  network: ws
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: lcv8v9l7oyamxxfz.v.3dns.vip
+- name: ⚡🇭🇰 008  | ⬇️ 6KB/s
+  type: vmess
+  server: 2b9hwy8ocx7q74nm.v.3dns.vip
+  port: 443
+  uuid: f23bb427c1f94373876c2f43e9f790f3
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: 2b9hwy8ocx7q74nm.v.3dns.vip
+  network: ws
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: ''
+- name: ⚡TH-vless
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  tls: false
+  servername: aisplay.ais.co.th
   flow: ''
+  network: ws
+  ws-opts:
+    path: /put
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
+- name: ⚡cf9
+  type: vmess
+  server: 104.21.82.183
+  port: 8880
+  uuid: 5a7021e0-26b4-45d6-b175-fe551601ca97
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: server26.beheshtbaneh.com
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: xx.jimobenpao.com
-- name: ⚡台湾1|@ripaojiedian
-  type: trojan
-  server: zhilegelian444.bpca2026.top
+      Host: server26.beheshtbaneh.com
+- name: ⚡me 057
+  type: vmess
+  server: qtkdr8jxe3wefxjm.v.3dns.vip
   port: 443
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-- name: ⚡TW - zhuhai.uk
+  uuid: f23bb427-c1f9-4373-866c-2f43e9f790f3
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: qtkdr8jxe3wvfxjm.v.3dns.vip
+  network: ws
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: qtkdr8jxe3wefxjm.v.3dns.vip
+- name: ⚡SWE
+  type: vless
+  server: ug19c59le.szf-797q4z0thq1j-node.552213.xyz
+  port: 22105
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  tls: true
+  servername: makona.is
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: ⚡TW-zhuhai
   type: http
   server: tw4-cdn-route.couldflare-cdn.com
   port: 443
@@ -46,21 +106,43 @@ proxies:
   tls: true
   sni: tw4-cdn-route.couldflare-cdn.com
   skip-cert-verify: true
-- name: ⚡github.com/freefq - 美国Fastly全球Anycast节点 13
+- name: ⚡SGP
+  type: vless
+  server: 213.35.126.38
+  port: 443
+  uuid: 9744a73b-359d-4524-818d-0935f015692c
+  tls: false
+  servername: 213.35.126.38
+  flow: ''
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 213.35.126.38
+- name: ⚡github.com/freefq - Fastly 13
   type: vmess
   server: gov.uk
   port: 443
-  uuid: 77848824-93b7-4b89-ffd0-e91afff406ce
+  uuid: 7784824-93b7-489a-fff0-0e61aff406ce
   alterId: 0
   cipher: auto
   tls: true
-  servername: zheshiscp.com
+  servername: zheshisc.com
   network: ws
   ws-opts:
     path: /77848824
     headers:
-      Host: zheshiscp.com
-- name: ⚡vless-2041509420
+      Host: zheshisc.com
+- name: ⚡JP-zhuhai
+  type: http
+  server: jpgmo101-cdn-route.couldflare-cdn.com
+  port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
+  tls: true
+  sni: jpgmo101-cdn-route.couldflare-cdn.com
+  skip-cert-verify: true
+- name: ⚡JP2
   type: vless
   server: 139.162.91.137
   port: 443
@@ -76,7 +158,18 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: ⚡vless-2069911775
+- name: ⚡SG2
+  type: vless
+  server: 107.149.188.183
+  port: 443
+  uuid: eb6b6847-96fa-4c2d-a1a5-7e57c9dec180
+  tls: true
+  servername: www.17173.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
+    short-id: d775f62d2182fd20
+- name: ⚡JP3
   type: vless
   server: 139.162.91.182
   port: 443
@@ -92,40 +185,50 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: ⚡新加坡2|@ripaojiedian
+- name: ⚡KR-zhuhai
+  type: socks5
+  server: 183.106.215.208
+  port: 1080
+  username: null
+  password: null
+- name: ⚡HK2
   type: vless
-  server: 107.149.188.183
+  server: 191.223.39.187
   port: 443
-  uuid: eb6b6847-96fa-4c2d-a1a5-7e57c9dec180
+  uuid: fe5388d5-f4b3-4e61-a9fc-d30dcde1eff6
   tls: true
   servername: www.17173.com
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
-    short-id: d775f62d2182fd20
-- name: ⚡JP - zhuhai.uk
-  type: http
-  server: jpgmo101-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
-  sni: jpgmo101-cdn-route.couldflare-cdn.com
-  skip-cert-verify: true
-- name: ⚡瑞典+V2CROSS.COM
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: c6b71ca78e0b8edf
+- name: ⚡TH-zhuhai02
+  type: socks5
+  server: 82.47.153.33
+  port: 42000
+  username: userZIsE
+  password: KsLwF8uu
+- name: ⚡CF66ms
   type: vless
-  server: 217.142.185.237
-  port: 2053
-  uuid: 5c03c190-b7e7-40ee-bdff-df71a1be8e29
-  tls: false
-  servername: 217.142.185.237
+  server: 104.21.83.94
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
   flow: ''
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: 217.142.185.237
-- name: ⚡日本4|@ripaojiedian
+      Host: xx.jimobenpao.com
+- name: ⚡TW1
+  type: trojan
+  server: zhilegelian444.bpca2026.top
+  port: 443
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+- name: ⚡JP4
   type: vless
   server: 107.148.1.49
   port: 443
@@ -136,113 +239,7 @@ proxies:
   reality-opts:
     public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
     short-id: 8cba9f8699227340
-- name: ⚡TH - zhuhai.uk 02
-  type: socks5
-  server: 82.47.153.33
-  port: 42000
-  username: userZIsE
-  password: KsLwF8uu
-- name: ⚡vless-2227034257
-  type: vless
-  server: www.npmjs.com
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  servername: xx.jimobenpao.com
-  flow: ''
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: ⚡vless-2232967210
-  type: vless
-  server: 104.18.125.141
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  servername: xx.jimobenpao.com
-  flow: ''
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: ⚡🇳🇱NL_1|1.6MB/s
-  type: vless
-  server: 164.37.224.249
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  servername: 80cb66x.nl13.h1clayd.click
-  flow: ''
-  reality-opts:
-    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
-    short-id: f72d4a2c7cbbacb1
-- name: ⚡🇩🇪DE_4|2.6MB/s
-  type: vless
-  server: img.tworiverssoftware.com
-  port: 2082
-  uuid: ss-T-ELEGRAM-ID-@conf0088
-  tls: false
-  servername: img.tworiverssoftware.com
-  flow: ''
-- name: ⚡vless-2222081791
-  type: vless
-  server: 172.67.67.89
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  servername: xx.jimobenpao.com
-  flow: ''
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: ⚡美国2|@ripaojiedian
-  type: vless
-  server: 172.235.50.209
-  port: 443
-  uuid: 1d53bb9d-5c26-4706-b067-a09df0d22578
-  tls: true
-  servername: itunes.apple.com
-  flow: ''
-  reality-opts:
-    public-key: eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU
-    short-id: 0c2ca327
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: ⚡vless-2217998395
-  type: vless
-  server: 188.114.99.0
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  tls: true
-  servername: jp3.yohototo.top
-  flow: ''
-  network: ws
-  ws-opts:
-    path: tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: ⚡vless-2232652619
-  type: vless
-  server: 104.17.134.117
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  servername: xx.jimobenpao.com
-  flow: ''
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: ⚡日本5|@ripaojiedian
+- name: ⚡JP5
   type: vless
   server: 172.81.96.32
   port: 443
@@ -253,199 +250,55 @@ proxies:
   reality-opts:
     public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
     short-id: 6fe1b8edbe2e29e7
-- name: ⚡vless-2232823909
-  type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  servername: xx.jimobenpao.com
-  flow: ''
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: ⚡vless-2226641607
-  type: vless
-  server: 172.64.150.17
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  servername: xx.jimobenpao.com
-  flow: ''
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: ⚡vless-2225901615
-  type: vless
-  server: news.zoom.us
-  port: 2096
-  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
-  tls: true
-  servername: specialforces.asia
-  flow: ''
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: specialforces.asia
-- name: ⚡美国6|@ripaojiedian
-  type: vless
-  server: 137.175.6.36
-  port: 443
-  uuid: b21ad2f4-9e4e-4258-80de-5c862cd612c5
-  tls: true
-  servername: www.apple.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
-    short-id: 757dc37bbfc27a79
-- name: ⚡vless-2225901617
-  type: vless
-  server: www.musinsa.com
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  servername: xx.jimobenpao.com
-  flow: ''
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: ⚡🇳🇱NL_4|1.9MB/s
-  type: vless
-  server: api.ferrin.uk
-  port: 443
-  uuid: bc28780a-98a3-409f-9343-70bf2260f31e
-  tls: true
-  servername: bc28780a.ferrin.uk
-  flow: ''
-- name: ⚡vless-2225901624
-  type: vless
-  server: cf.0sm.com
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  servername: xx.jimobenpao.com
-  flow: ''
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: ⚡vless-2223064696
-  type: vless
-  server: 172.67.74.177
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  servername: xx.jimobenpao.com
-  flow: ''
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: ⚡github.com/freefq - 美国CloudFlare公司CDN节点 4
-  type: vmess
-  server: www.darkroom.lol
-  port: 8080
-  uuid: 22826b44-5c1a-4b4b-dbaa-83a2e8bd95f0
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: www.darkroom.lol
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: www.darkroom.lol
-- name: ⚡vless-2204101789
-  type: vless
-  server: 104.21.0.1
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  tls: true
-  servername: jp3.yohototo.top
-  flow: ''
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
 proxy-groups:
 - name: 节点选择
   type: select
   proxies:
   - 自动优选
-  - ⚡vless-2223511707
-  - ⚡台湾1|@ripaojiedian
-  - ⚡TW - zhuhai.uk
-  - ⚡github.com/freefq - 美国Fastly全球Anycast节点 13
-  - ⚡vless-2041509420
-  - ⚡vless-2069911775
-  - ⚡新加坡2|@ripaojiedian
-  - ⚡JP - zhuhai.uk
-  - ⚡瑞典+V2CROSS.COM
-  - ⚡日本4|@ripaojiedian
-  - ⚡TH - zhuhai.uk 02
-  - ⚡vless-2227034257
-  - ⚡vless-2232967210
-  - ⚡🇳🇱NL_1|1.6MB/s
-  - ⚡🇩🇪DE_4|2.6MB/s
-  - ⚡vless-2222081791
-  - ⚡美国2|@ripaojiedian
-  - ⚡vless-2217998395
-  - ⚡vless-2232652619
-  - ⚡日本5|@ripaojiedian
-  - ⚡vless-2232823909
-  - ⚡vless-2226641607
-  - ⚡vless-2225901615
-  - ⚡美国6|@ripaojiedian
-  - ⚡vless-2225901617
-  - ⚡🇳🇱NL_4|1.9MB/s
-  - ⚡vless-2225901624
-  - ⚡vless-2223064696
-  - ⚡github.com/freefq - 美国CloudFlare公司CDN节点 4
-  - ⚡vless-2204101789
+  - ⚡🇭🇰 022  | ⬇️ 11KB/s
+  - ⚡🇭🇰 008  | ⬇️ 6KB/s
+  - ⚡TH-vless
+  - ⚡cf9
+  - ⚡me 057
+  - ⚡SWE
+  - ⚡TW-zhuhai
+  - ⚡SGP
+  - ⚡github.com/freefq - Fastly 13
+  - ⚡JP-zhuhai
+  - ⚡JP2
+  - ⚡SG2
+  - ⚡JP3
+  - ⚡KR-zhuhai
+  - ⚡HK2
+  - ⚡TH-zhuhai02
+  - ⚡CF66ms
+  - ⚡TW1
+  - ⚡JP4
+  - ⚡JP5
   - DIRECT
 - name: 自动优选
   type: url-test
   proxies:
-  - ⚡vless-2223511707
-  - ⚡台湾1|@ripaojiedian
-  - ⚡TW - zhuhai.uk
-  - ⚡github.com/freefq - 美国Fastly全球Anycast节点 13
-  - ⚡vless-2041509420
-  - ⚡vless-2069911775
-  - ⚡新加坡2|@ripaojiedian
-  - ⚡JP - zhuhai.uk
-  - ⚡瑞典+V2CROSS.COM
-  - ⚡日本4|@ripaojiedian
-  - ⚡TH - zhuhai.uk 02
-  - ⚡vless-2227034257
-  - ⚡vless-2232967210
-  - ⚡🇳🇱NL_1|1.6MB/s
-  - ⚡🇩🇪DE_4|2.6MB/s
-  - ⚡vless-2222081791
-  - ⚡美国2|@ripaojiedian
-  - ⚡vless-2217998395
-  - ⚡vless-2232652619
-  - ⚡日本5|@ripaojiedian
-  - ⚡vless-2232823909
-  - ⚡vless-2226641607
-  - ⚡vless-2225901615
-  - ⚡美国6|@ripaojiedian
-  - ⚡vless-2225901617
-  - ⚡🇳🇱NL_4|1.9MB/s
-  - ⚡vless-2225901624
-  - ⚡vless-2223064696
-  - ⚡github.com/freefq - 美国CloudFlare公司CDN节点 4
-  - ⚡vless-2204101789
+  - ⚡🇭🇰 022  | ⬇️ 11KB/s
+  - ⚡🇭🇰 008  | ⬇️ 6KB/s
+  - ⚡TH-vless
+  - ⚡cf9
+  - ⚡me 057
+  - ⚡SWE
+  - ⚡TW-zhuhai
+  - ⚡SGP
+  - ⚡github.com/freefq - Fastly 13
+  - ⚡JP-zhuhai
+  - ⚡JP2
+  - ⚡SG2
+  - ⚡JP3
+  - ⚡KR-zhuhai
+  - ⚡HK2
+  - ⚡TH-zhuhai02
+  - ⚡CF66ms
+  - ⚡TW1
+  - ⚡JP4
+  - ⚡JP5
   url: http://cp.cloudflare.com/generate_204
   interval: 30
   tolerance: 10
