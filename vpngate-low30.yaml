@@ -382,6 +382,36 @@ proxy-groups:
   type: select
   proxies:
   - 自动优选
+  - ⚡vless-2223511707
+  - ⚡台湾1|@ripaojiedian
+  - ⚡TW - zhuhai.uk
+  - ⚡github.com/freefq - 美国Fastly全球Anycast节点 13
+  - ⚡vless-2041509420
+  - ⚡vless-2069911775
+  - ⚡新加坡2|@ripaojiedian
+  - ⚡JP - zhuhai.uk
+  - ⚡瑞典+V2CROSS.COM
+  - ⚡日本4|@ripaojiedian
+  - ⚡TH - zhuhai.uk 02
+  - ⚡vless-2227034257
+  - ⚡vless-2232967210
+  - ⚡🇳🇱NL_1|1.6MB/s
+  - ⚡🇩🇪DE_4|2.6MB/s
+  - ⚡vless-2222081791
+  - ⚡美国2|@ripaojiedian
+  - ⚡vless-2217998395
+  - ⚡vless-2232652619
+  - ⚡日本5|@ripaojiedian
+  - ⚡vless-2232823909
+  - ⚡vless-2226641607
+  - ⚡vless-2225901615
+  - ⚡美国6|@ripaojiedian
+  - ⚡vless-2225901617
+  - ⚡🇳🇱NL_4|1.9MB/s
+  - ⚡vless-2225901624
+  - ⚡vless-2223064696
+  - ⚡github.com/freefq - 美国CloudFlare公司CDN节点 4
+  - ⚡vless-2204101789
   - DIRECT
 - name: 自动优选
   type: url-test
