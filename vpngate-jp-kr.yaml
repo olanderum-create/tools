@@ -535,6 +535,7 @@ proxy-groups:
   interval: 30
   tolerance: 10
   proxies:
+  - WARP
   - ⚡TH-vless
   - ⚡me 057
   - ⚡cf9
