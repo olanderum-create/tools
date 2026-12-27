@@ -467,6 +467,20 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
+- name: WARP
+  type: wireguard
+  server: engage.cloudflareclient.com
+  port: 2408
+  ip: 172.16.0.2
+  private-key: KHNMzFVdGOfJiZ/5F9ZZ62UfJeK/f9UUtEy5fx6+3nM=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  udp: true
+  mtu: 1280
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+  ipv6: 2606:4700:110:83c1:1907:23e2:a6ff:1fc5
 proxy-groups:
 - name: 节点选择
   type: select
@@ -513,6 +527,7 @@ proxy-groups:
   - 🇯🇵 JP vless-2232967210
   - 🇯🇵 JP vless-2232104092
   - ⚡CF66ms
+  - WARP
   - DIRECT
 - name: 自动优选
   type: url-test
