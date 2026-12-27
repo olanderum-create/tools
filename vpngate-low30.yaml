@@ -17,34 +17,6 @@ dns:
   default-nameserver:
   - 223.5.5.5
 proxies:
-- name: ⚡🇭🇰 022  | ⬇️ 11KB/s
-  type: vmess
-  server: 47.243.65.243
-  port: 443
-  uuid: f23bb427c1f94373876c2f43e9f790f3
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: lcv8v9l7oyamxxfz.v.3dns.vip
-  network: ws
-  ws-opts:
-    path: /ws-vmess
-    headers:
-      Host: lcv8v9l7oyamxxfz.v.3dns.vip
-- name: ⚡🇭🇰 008  | ⬇️ 6KB/s
-  type: vmess
-  server: 2b9hwy8ocx7q74nm.v.3dns.vip
-  port: 443
-  uuid: f23bb427c1f94373876c2f43e9f790f3
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: 2b9hwy8ocx7q74nm.v.3dns.vip
-  network: ws
-  ws-opts:
-    path: /ws-vmess
-    headers:
-      Host: ''
 - name: ⚡TH-vless
   type: vless
   server: aisplay.ais.co.th
@@ -58,20 +30,6 @@ proxies:
     path: /put
     headers:
       Host: ds6fb3q8fg3nh.cloudfront.net
-- name: ⚡cf9
-  type: vmess
-  server: 104.21.82.183
-  port: 8880
-  uuid: 5a7021e0-26b4-45d6-b175-fe551601ca97
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: server26.beheshtbaneh.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: server26.beheshtbaneh.com
 - name: ⚡me 057
   type: vmess
   server: qtkdr8jxe3wefxjm.v.3dns.vip
@@ -86,6 +44,64 @@ proxies:
     path: /ws-vmess
     headers:
       Host: qtkdr8jxe3wefxjm.v.3dns.vip
+- name: ⚡cf9
+  type: vmess
+  server: 104.21.82.183
+  port: 8880
+  uuid: 5a7021e0-26b4-45d6-b175-fe551601ca97
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: server26.beheshtbaneh.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: server26.beheshtbaneh.com
+- name: ⚡🇭🇰 008  | ⬇️ 6KB/s
+  type: vmess
+  server: 2b9hwy8ocx7q74nm.v.3dns.vip
+  port: 443
+  uuid: f23bb427c1f94373876c2f43e9f790f3
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: 2b9hwy8ocx7q74nm.v.3dns.vip
+  network: ws
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: ''
+- name: ⚡🇭🇰 022  | ⬇️ 11KB/s
+  type: vmess
+  server: 47.243.65.243
+  port: 443
+  uuid: f23bb427c1f94373876c2f43e9f790f3
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: lcv8v9l7oyamxxfz.v.3dns.vip
+  network: ws
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: lcv8v9l7oyamxxfz.v.3dns.vip
+- name: ⚡TW-zhuhai
+  type: http
+  server: tw4-cdn-route.couldflare-cdn.com
+  port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
+  tls: true
+  sni: tw4-cdn-route.couldflare-cdn.com
+  skip-cert-verify: true
+- name: ⚡TW1
+  type: trojan
+  server: zhilegelian444.bpca2026.top
+  port: 443
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
 - name: ⚡SWE
   type: vless
   server: ug19c59le.szf-797q4z0thq1j-node.552213.xyz
@@ -97,28 +113,22 @@ proxies:
   reality-opts:
     public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
     short-id: c6c33208
-- name: ⚡TW-zhuhai
-  type: http
-  server: tw4-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
-  sni: tw4-cdn-route.couldflare-cdn.com
-  skip-cert-verify: true
-- name: ⚡SGP
+- name: ⚡JP3
   type: vless
-  server: 213.35.126.38
+  server: 139.162.91.182
   port: 443
-  uuid: 9744a73b-359d-4524-818d-0935f015692c
-  tls: false
-  servername: 213.35.126.38
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  tls: true
+  servername: itunes.apple.com
   flow: ''
+  reality-opts:
+    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
+    short-id: db1a5f5e
   network: ws
   ws-opts:
-    path: /
+    path: /ws
     headers:
-      Host: 213.35.126.38
+      Host: itunes.apple.com
 - name: ⚡github.com/freefq - Fastly 13
   type: vmess
   server: gov.uk
@@ -133,15 +143,6 @@ proxies:
     path: /77848824
     headers:
       Host: zheshisc.com
-- name: ⚡JP-zhuhai
-  type: http
-  server: jpgmo101-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
-  sni: jpgmo101-cdn-route.couldflare-cdn.com
-  skip-cert-verify: true
 - name: ⚡JP2
   type: vless
   server: 139.162.91.137
@@ -169,28 +170,38 @@ proxies:
   reality-opts:
     public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
     short-id: d775f62d2182fd20
-- name: ⚡JP3
-  type: vless
-  server: 139.162.91.182
+- name: ⚡JP-zhuhai
+  type: http
+  server: jpgmo101-cdn-route.couldflare-cdn.com
   port: 443
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
-  servername: itunes.apple.com
-  flow: ''
-  reality-opts:
-    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
-    short-id: db1a5f5e
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
+  sni: jpgmo101-cdn-route.couldflare-cdn.com
+  skip-cert-verify: true
 - name: ⚡KR-zhuhai
   type: socks5
   server: 183.106.215.208
   port: 1080
   username: null
   password: null
+- name: ⚡JP5
+  type: vless
+  server: 172.81.96.32
+  port: 443
+  uuid: c053afcc-58b1-42d2-98cd-9709a96fddb6
+  tls: true
+  servername: www.17173.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
+    short-id: 6fe1b8edbe2e29e7
+- name: ⚡TH-zhuhai02
+  type: socks5
+  server: 82.47.153.33
+  port: 42000
+  username: userZIsE
+  password: KsLwF8uu
 - name: ⚡HK2
   type: vless
   server: 191.223.39.187
@@ -202,12 +213,19 @@ proxies:
   reality-opts:
     public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
     short-id: c6b71ca78e0b8edf
-- name: ⚡TH-zhuhai02
-  type: socks5
-  server: 82.47.153.33
-  port: 42000
-  username: userZIsE
-  password: KsLwF8uu
+- name: ⚡SGP
+  type: vless
+  server: 213.35.126.38
+  port: 443
+  uuid: 9744a73b-359d-4524-818d-0935f015692c
+  tls: false
+  servername: 213.35.126.38
+  flow: ''
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 213.35.126.38
 - name: ⚡CF66ms
   type: vless
   server: 104.21.83.94
@@ -221,88 +239,56 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
-- name: ⚡TW1
-  type: trojan
-  server: zhilegelian444.bpca2026.top
-  port: 443
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-- name: ⚡JP4
-  type: vless
-  server: 107.148.1.49
-  port: 443
-  uuid: 339189b1-fb91-471d-b868-04e26d5e6906
-  tls: true
-  servername: www.17173.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
-    short-id: 8cba9f8699227340
-- name: ⚡JP5
-  type: vless
-  server: 172.81.96.32
-  port: 443
-  uuid: c053afcc-58b1-42d2-98cd-9709a96fddb6
-  tls: true
-  servername: www.17173.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
-    short-id: 6fe1b8edbe2e29e7
 proxy-groups:
 - name: 节点选择
   type: select
   proxies:
   - 自动优选
-  - ⚡🇭🇰 022  | ⬇️ 11KB/s
-  - ⚡🇭🇰 008  | ⬇️ 6KB/s
   - ⚡TH-vless
-  - ⚡cf9
   - ⚡me 057
-  - ⚡SWE
+  - ⚡cf9
+  - ⚡🇭🇰 008  | ⬇️ 6KB/s
+  - ⚡🇭🇰 022  | ⬇️ 11KB/s
   - ⚡TW-zhuhai
-  - ⚡SGP
+  - ⚡TW1
+  - ⚡SWE
+  - ⚡JP3
   - ⚡github.com/freefq - Fastly 13
-  - ⚡JP-zhuhai
   - ⚡JP2
   - ⚡SG2
-  - ⚡JP3
+  - ⚡JP-zhuhai
   - ⚡KR-zhuhai
-  - ⚡HK2
-  - ⚡TH-zhuhai02
-  - ⚡CF66ms
-  - ⚡TW1
-  - ⚡JP4
   - ⚡JP5
+  - ⚡TH-zhuhai02
+  - ⚡HK2
+  - ⚡SGP
+  - ⚡CF66ms
   - DIRECT
 - name: 自动优选
   type: url-test
-  proxies:
-  - ⚡🇭🇰 022  | ⬇️ 11KB/s
-  - ⚡🇭🇰 008  | ⬇️ 6KB/s
-  - ⚡TH-vless
-  - ⚡cf9
-  - ⚡me 057
-  - ⚡SWE
-  - ⚡TW-zhuhai
-  - ⚡SGP
-  - ⚡github.com/freefq - Fastly 13
-  - ⚡JP-zhuhai
-  - ⚡JP2
-  - ⚡SG2
-  - ⚡JP3
-  - ⚡KR-zhuhai
-  - ⚡HK2
-  - ⚡TH-zhuhai02
-  - ⚡CF66ms
-  - ⚡TW1
-  - ⚡JP4
-  - ⚡JP5
   url: http://cp.cloudflare.com/generate_204
   interval: 30
   tolerance: 10
-  lazy: false
+  proxies:
+  - ⚡TH-vless
+  - ⚡me 057
+  - ⚡cf9
+  - ⚡🇭🇰 008  | ⬇️ 6KB/s
+  - ⚡🇭🇰 022  | ⬇️ 11KB/s
+  - ⚡TW-zhuhai
+  - ⚡TW1
+  - ⚡SWE
+  - ⚡JP3
+  - ⚡github.com/freefq - Fastly 13
+  - ⚡JP2
+  - ⚡SG2
+  - ⚡JP-zhuhai
+  - ⚡KR-zhuhai
+  - ⚡JP5
+  - ⚡TH-zhuhai02
+  - ⚡HK2
+  - ⚡SGP
+  - ⚡CF66ms
 rules:
 - GEOIP,CN,DIRECT
 - MATCH,节点选择
