@@ -59,6 +59,21 @@ proxies:
   - 1.1.1.1
   - 8.8.8.8
   ipv6: 2606:4700:110:83c1:1907:23e2:a6ff:1fc5
+- name: WARP-JP
+  type: wireguard
+  server: 162.159.192.214
+  port: 2408
+  ip: 172.16.0.2
+  private-key: KHNMzFVdGOfJiZ/5F9ZZ62UfJeK/f9UUtEy5fx6+3nM=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  udp: true
+  mtu: 1280
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+  ipv6: 2606:4700:110:83c1:1907:23e2:a6ff:1fc5
+  dialer-proxy: 日本中转
 - name: ⚡TH-vless
   type: vless
   server: aisplay.ais.co.th
@@ -515,6 +530,7 @@ proxy-groups:
   proxies:
   - 自动优选
   - WARP优选
+  - WARP-JP
   - WARP-1
   - WARP-2
   - WARP-3
@@ -614,9 +630,38 @@ proxy-groups:
   interval: 60
   lazy: true
   proxies:
+  - WARP-JP
   - WARP-1
   - WARP-2
   - WARP-3
+- name: 日本中转
+  type: url-test
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  proxies:
+  - ⚡JP3
+  - 🇯🇵 JP vless-2219643763
+  - ⚡JP2
+  - ⚡JP-zhuhai
+  - ⚡JP5
+  - 🇯🇵 JP vless-2223064696
+  - 🇯🇵 JP vless-2222081791
+  - 🇯🇵 JP vless-2227034257
+  - 🇯🇵 JP vless-2232652619
+  - 🇯🇵 JP vless-2226641607
+  - 🇯🇵 JP vless-2207574807
+  - 🇯🇵 JP vless-2107276051
+  - 🇯🇵 JP vless-2230131801
+  - 🇯🇵 JP vless-2233219699
+  - 🇯🇵 JP vless-2150168712
+  - 🇯🇵 JP vless-2225901624
+  - 🇯🇵 JP vless-2225901617
+  - 🇯🇵 JP vless-2219643772
+  - 🇯🇵 JP vless-2097913337
+  - 🇯🇵 JP vless-2232967210
+  - 🇯🇵 JP vless-2232104092
 rules:
 - GEOIP,CN,DIRECT
 - MATCH,节点选择

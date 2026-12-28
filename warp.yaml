@@ -45,11 +45,255 @@ proxies:
   - 1.1.1.1
   - 8.8.8.8
   ipv6: 2606:4700:110:83c1:1907:23e2:a6ff:1fc5
+- name: WARP-JP
+  type: wireguard
+  server: 162.159.192.214
+  port: 2408
+  ip: 172.16.0.2
+  private-key: KHNMzFVdGOfJiZ/5F9ZZ62UfJeK/f9UUtEy5fx6+3nM=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  udp: true
+  mtu: 1280
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+  ipv6: 2606:4700:110:83c1:1907:23e2:a6ff:1fc5
+  dialer-proxy: 日本中转
+- name: ⚡JP3
+  type: vless
+  server: 139.162.91.182
+  port: 443
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  tls: true
+  servername: itunes.apple.com
+  flow: ''
+  reality-opts:
+    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
+    short-id: db1a5f5e
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 JP vless-2219643763
+  network: ws
+  port: 443
+  server: cloudflare-ip.mofashi.ltd
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+- name: ⚡JP2
+  type: vless
+  server: 139.162.91.137
+  port: 443
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+  tls: true
+  servername: itunes.apple.com
+  flow: ''
+  reality-opts:
+    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
+    short-id: 0c0c806b
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: ⚡JP-zhuhai
+  type: http
+  server: jpgmo101-cdn-route.couldflare-cdn.com
+  port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
+  tls: true
+  sni: jpgmo101-cdn-route.couldflare-cdn.com
+  skip-cert-verify: true
+- name: ⚡JP5
+  type: vless
+  server: 172.81.96.32
+  port: 443
+  uuid: c053afcc-58b1-42d2-98cd-9709a96fddb6
+  tls: true
+  servername: www.17173.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
+    short-id: 6fe1b8edbe2e29e7
+- name: 🇯🇵 JP vless-2223064696
+  network: ws
+  port: 443
+  server: 172.67.74.177
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+- name: 🇯🇵 JP vless-2222081791
+  network: ws
+  port: 443
+  server: 172.67.67.89
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+- name: 🇯🇵 JP vless-2227034257
+  network: ws
+  port: 443
+  server: www.npmjs.com
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+- name: 🇯🇵 JP vless-2232652619
+  network: ws
+  port: 443
+  server: 104.17.134.117
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+- name: 🇯🇵 JP vless-2226641607
+  network: ws
+  port: 443
+  server: 172.64.150.17
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+- name: 🇯🇵 JP vless-2207574807
+  network: ws
+  port: 443
+  server: 188.114.99.0
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- client-fingerprint: chrome
+  name: 🇯🇵 JP vless-2107276051
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
+    short-id: b68f7194
+  server: 45.63.127.213
+  servername: itunes.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
+- name: 🇯🇵 JP vless-2230131801
+  network: ws
+  port: 443
+  server: 172.66.1.211
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+- name: 🇯🇵 JP vless-2233219699
+  network: ws
+  port: 443
+  server: 162.159.141.215
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+- name: 🇯🇵 JP vless-2150168712
+  network: ws
+  port: 443
+  server: 172.67.217.240
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: 🇯🇵 JP vless-2225901624
+  network: ws
+  port: 443
+  server: cf.0sm.com
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+- name: 🇯🇵 JP vless-2225901617
+  network: ws
+  port: 443
+  server: www.musinsa.com
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+- name: 🇯🇵 JP vless-2219643772
+  network: ws
+  port: 443
+  server: 104.18.93.7
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+- client-fingerprint: chrome
+  name: 🇯🇵 JP vless-2097913337
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
+    short-id: 9dde1fdb
+  server: 45.76.100.165
+  servername: itunes.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+- name: 🇯🇵 JP vless-2232967210
+  network: ws
+  port: 443
+  server: 104.18.125.141
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+- name: 🇯🇵 JP vless-2232104092
+  network: ws
+  port: 443
+  server: 104.18.113.47
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
 proxy-groups:
 - name: 节点选择
   type: select
   proxies:
   - WARP优选
+  - WARP-JP
   - WARP-1
   - WARP-2
   - WARP-3
@@ -60,9 +304,38 @@ proxy-groups:
   interval: 60
   lazy: true
   proxies:
+  - WARP-JP
   - WARP-1
   - WARP-2
   - WARP-3
+- name: 日本中转
+  type: url-test
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  proxies:
+  - ⚡JP3
+  - 🇯🇵 JP vless-2219643763
+  - ⚡JP2
+  - ⚡JP-zhuhai
+  - ⚡JP5
+  - 🇯🇵 JP vless-2223064696
+  - 🇯🇵 JP vless-2222081791
+  - 🇯🇵 JP vless-2227034257
+  - 🇯🇵 JP vless-2232652619
+  - 🇯🇵 JP vless-2226641607
+  - 🇯🇵 JP vless-2207574807
+  - 🇯🇵 JP vless-2107276051
+  - 🇯🇵 JP vless-2230131801
+  - 🇯🇵 JP vless-2233219699
+  - 🇯🇵 JP vless-2150168712
+  - 🇯🇵 JP vless-2225901624
+  - 🇯🇵 JP vless-2225901617
+  - 🇯🇵 JP vless-2219643772
+  - 🇯🇵 JP vless-2097913337
+  - 🇯🇵 JP vless-2232967210
+  - 🇯🇵 JP vless-2232104092
 rules:
 - GEOIP,CN,DIRECT
 - MATCH,节点选择
